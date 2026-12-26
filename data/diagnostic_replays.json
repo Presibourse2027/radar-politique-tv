@@ -1,7 +1,7 @@
 {
-  "genereLe": "2026-12-26T16:53:24Z",
+  "genereLe": "2026-12-26T20:57:19Z",
   "replaysInfo": {
-    "genereLe": "2026-12-26T16:53:25Z",
+    "genereLe": "2026-12-26T20:57:19Z",
     "youtubeIds": {
       "BFMTV": "UCXwDLMDV86ldKoFVc_g8P0g",
       "LCI": "UCewhc0fvja891XkpIPGRMxQ",
@@ -23,34 +23,34 @@
       "BFM TV": {
         "compte": "BFMTV",
         "lues": 15,
-        "retenues": 0,
-        "shorts": 11,
-        "plusRecente": "2026-12-26T16:30:40Z",
-        "exemple": "Bordeaux : une boucherie halal visée par une vague de haine islamophobe sur les réseaux so"
+        "retenues": 1,
+        "shorts": 10,
+        "plusRecente": "2026-12-26T19:06:20Z",
+        "exemple": "Campagne présidentielle: Teddy Riner est arrivé en Guadeloupe, où il doit tenir son premie"
       },
       "LCI": {
         "compte": "LCI",
         "lues": 15,
         "retenues": 8,
-        "shorts": 2,
-        "plusRecente": "2026-12-26T15:39:00Z",
-        "exemple": "Le Rasonque, traitement contre le cancer du pancréas, pourrait être disponible \"dès janvie"
+        "shorts": 1,
+        "plusRecente": "2026-12-26T19:42:58Z",
+        "exemple": "Le Grand Dossier \"Missile russe en Finlande : un acte de guerre ?\" du samedi 26 décembre 2"
       },
       "CNews": {
         "compte": "CNEWS",
         "lues": 15,
-        "retenues": 2,
+        "retenues": 5,
         "shorts": 0,
-        "plusRecente": "2026-12-26T16:40:21Z",
-        "exemple": "Radouan Kourak : «Les prisons sont des 'Club Med'»"
+        "plusRecente": "2026-12-26T20:24:04Z",
+        "exemple": "Naïma M'Faddel : «Marine Le Pen dégage beaucoup d'empathie envers le peuple et les Françai"
       },
       "franceinfo": {
         "compte": "franceinfo",
         "lues": 15,
-        "retenues": 0,
-        "shorts": 5,
-        "plusRecente": "2026-12-26T16:00:53Z",
-        "exemple": "\"La Russie passe son temps à tester ses voisins\" : Nouvelle intrusion russe en Finlande ?"
+        "retenues": 3,
+        "shorts": 1,
+        "plusRecente": "2026-12-26T20:21:18Z",
+        "exemple": "\"Il risque la réclusion criminelle à perpétuité\" : Le suspect à Pantin mis en examen et éc"
       },
       "LCP": {
         "compte": "LCP - Assemblée nationale",
@@ -65,8 +65,8 @@
         "lues": 15,
         "retenues": 0,
         "shorts": 10,
-        "plusRecente": "2026-12-26T12:01:12Z",
-        "exemple": "En France, la tentation de l'autoritarisme ?"
+        "plusRecente": "2026-12-26T17:01:19Z",
+        "exemple": "L'homme de la préhistoire était-il macho ?"
       },
       "France 24": {
         "compte": "FRANCE 24",
@@ -80,41 +80,41 @@
         "compte": "TF1 INFO",
         "lues": 15,
         "retenues": 0,
-        "shorts": 10,
-        "plusRecente": "2026-12-26T16:25:18Z",
-        "exemple": "🔴 Une adolescente de 15 ans recherchée par 250 bénévoles en Meurthe-et-Moselle"
+        "shorts": 7,
+        "plusRecente": "2026-12-26T20:20:57Z",
+        "exemple": "Une mère et son fils percutés par deux trains : le pronostic vital de l'enfant est toujour"
       },
       "C dans l'air": {
         "compte": "C dans l'air - France Télévisions",
         "lues": 15,
-        "retenues": 7,
-        "shorts": 3,
-        "plusRecente": "2026-12-26T06:00:35Z",
-        "exemple": "Trêve en Ukraine : \"Sur le front, il y a 3 500 violations.\""
+        "retenues": 6,
+        "shorts": 4,
+        "plusRecente": "2026-12-26T20:00:19Z",
+        "exemple": "Cuba : la prochaine guerre de Donald Trump ?"
       },
       "C à vous": {
         "compte": "C à vous - France Télévisions",
         "lues": 15,
-        "retenues": 2,
-        "shorts": 4,
-        "plusRecente": "2026-12-26T16:30:05Z",
-        "exemple": "Ycare et Dany Boon racontent leur rencontre avec Céline Dion"
+        "retenues": 3,
+        "shorts": 3,
+        "plusRecente": "2026-12-26T20:00:13Z",
+        "exemple": "Le récap' de l'année - L'ABC de Bertrand Chameroy"
       },
       "Quotidien": {
         "compte": "Quotidien",
         "lues": 15,
         "retenues": 5,
         "shorts": 2,
-        "plusRecente": "2026-12-25T19:00:27Z",
-        "exemple": "La picole sans alcool : une mixologue nous apprend à faire la fête sobrement"
+        "plusRecente": "2026-12-26T19:00:22Z",
+        "exemple": "8 mois prisonnière sous la glace : Tamara Klink raconte son épopée au Groenland"
       },
       "France Inter": {
         "compte": "France Inter",
         "lues": 15,
         "retenues": 0,
-        "shorts": 12,
-        "plusRecente": "2026-12-26T15:26:51Z",
-        "exemple": "Antoine Lilti : \"Souvent, on a une vision caricaturale des Lumières\""
+        "shorts": 13,
+        "plusRecente": "2026-12-26T20:30:23Z",
+        "exemple": "Quand les métayers togolais goûtent à la fêve de cacao qu'ils produisent. #chocolate #food"
       },
       "RTL": {
         "compte": "RTL",
@@ -127,10 +127,10 @@
       "Europe 1": {
         "compte": "Europe 1",
         "lues": 15,
-        "retenues": 8,
+        "retenues": 6,
         "shorts": 0,
-        "plusRecente": "2026-12-26T13:00:19Z",
-        "exemple": "Hondelatte Raconte : L'affaire Ridgway (récit intégral)"
+        "plusRecente": "2026-12-26T20:36:02Z",
+        "exemple": "Avant la fermeture définitive du BHV, les clients font leurs adieux avec tristesse au maga"
       },
       "RMC": {
         "compte": "RMC",
@@ -145,16 +145,16 @@
         "lues": 15,
         "retenues": 0,
         "shorts": 0,
-        "plusRecente": "2026-12-26T15:04:09Z",
-        "exemple": "Trêve des confiseurs au travail : vraie pause ou faux-semblant ?"
+        "plusRecente": "2026-12-26T17:11:39Z",
+        "exemple": "Le Monde à découvrir - La Polynésie ou le voyage d'une vie !"
       },
       "Arte": {
         "compte": "ARTE",
         "lues": 15,
         "retenues": 2,
         "shorts": 2,
-        "plusRecente": "2026-12-26T16:30:19Z",
-        "exemple": "Japon : quand le riz devient saké | 360° Reportage | ARTE"
+        "plusRecente": "2026-12-26T19:00:38Z",
+        "exemple": "Être noir à l'Opéra | ARTE"
       },
       "i24 News": {
         "compte": "i24NEWS Français",
@@ -169,29 +169,29 @@
         "lues": 15,
         "retenues": 0,
         "shorts": 14,
-        "plusRecente": "2026-12-26T15:00:36Z",
-        "exemple": "Marine et les comédies musicales 🎵"
+        "plusRecente": "2026-12-26T19:00:16Z",
+        "exemple": "Le chauffeur est insupportable 🤣"
       }
     },
     "plateformes": {
       "BFMTV.com": {
         "sitemapsLus": [
           "index https://www.bfmtv.com/sitemap_index_videos.xml (92)",
-          "https://www.bfmtv.com/sitemaps/videos/2026-0.xml.gz (716 retenue(s))",
+          "https://www.bfmtv.com/sitemaps/videos/2026-0.xml.gz (698 retenue(s))",
           "https://www.bfmtv.com/sitemaps/videos/2025-0.xml.gz (0 retenue(s))",
           "https://www.bfmtv.com/sitemaps/videos/2024-0.xml.gz (0 retenue(s))"
         ],
         "pagesVues": 15000,
-        "pagesRecentes": 1091,
+        "pagesRecentes": 1066,
         "retenues": 350,
         "exemples": [
+          "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-en-baisse-dans-les-sondages-teddy-riner-a-la-recherche-d-un-second-souffle_VN-202612260205.html",
           "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-il-est-clair-que-la-bataille-politique-ne-fait-que-commencer-pourquoi-la-campagne-pour-la-presidentielle-2027-va-s-accelerer-en-janvier_VN-202612260068.html",
           "https://www.bfmtv.com/politique/video-presidentielle-2027-teddy-riner-organise-son-premier-meeting-de-campagne-en-guadeloupe-ce-samedi_VN-202612260023.html",
-          "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-menace-de-trump-une-cubaine-temoigne-sur-bfmtv-25-12_VN-202612250324.html",
-          "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-colere-sociale-la-vie-democratique-passe-aussi-par-les-mobilisations-explique-guillaume-roubaud-quashie-porte-parole-du-pcf_VN-202612250265.html"
+          "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-menace-de-trump-une-cubaine-temoigne-sur-bfmtv-25-12_VN-202612250324.html"
         ],
         "apercu": [
-          "https://www.bfmtv.com/meteo/video-previsions-de-ce-soir-et-du-27-decembre-2026_VN-202612260159.html | 2026-12-26T14:50:00.000Z",
+          "https://www.bfmtv.com/police-justice/video-joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-ont-e | 2026-12-26T17:52:40.000Z",
           "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-31-decembre-en-direct-des-champs-elysees-31-12_VN- | 2025-12-31T23:54:41.000Z",
           "https://www.bfmtv.com/societe/bfmtv-vous-souhaite-une-tres-bonne-annee-2025_VN-202412310602.html | 2024-12-31T23:18:10.000Z"
         ],
@@ -200,11 +200,11 @@
       "TF1+": {
         "sitemapsLus": [
           "index https://www.tf1.fr/sitemaps/sitemap-i.xml (61)",
-          "https://www.tf1.fr/sitemaps/sitemap-i1.xml (37 retenue(s))",
-          "https://www.tf1.fr/sitemaps/sitemap-i2.xml (31 retenue(s))",
-          "https://www.tf1.fr/sitemaps/sitemap-i3.xml (44 retenue(s))",
-          "https://www.tf1.fr/sitemaps/sitemap-i4.xml (41 retenue(s))",
-          "https://www.tf1.fr/sitemaps/sitemap-i5.xml (17 retenue(s))",
+          "https://www.tf1.fr/sitemaps/sitemap-i1.xml (31 retenue(s))",
+          "https://www.tf1.fr/sitemaps/sitemap-i2.xml (38 retenue(s))",
+          "https://www.tf1.fr/sitemaps/sitemap-i3.xml (34 retenue(s))",
+          "https://www.tf1.fr/sitemaps/sitemap-i4.xml (49 retenue(s))",
+          "https://www.tf1.fr/sitemaps/sitemap-i5.xml (16 retenue(s))",
           "https://www.tf1.fr/sitemaps/sitemap-i-fr-dz1.xml (0 retenue(s))",
           "https://www.tf1.fr/sitemaps/sitemap-i-fr-dz2.xml (0 retenue(s))",
           "https://www.tf1.fr/sitemaps/sitemap-i-fr-bj1.xml (0 retenue(s))",
@@ -230,24 +230,24 @@
           "https://www.tf1.fr/sitemaps/sitemap-i-fr-ci1.xml (0 retenue(s))",
           "https://www.tf1.fr/sitemaps/sitemap-i-fr-ci2.xml (0 retenue(s))"
         ],
-        "pagesVues": 889767,
-        "pagesRecentes": 2070,
-        "retenues": 170,
+        "pagesVues": 889727,
+        "pagesRecentes": 2052,
+        "retenues": 168,
         "exemples": [
-          "https://www.tf1.fr/tmc/quotidien-avec-yann-barthes/videos/liberez-nos-bouteilles-le-combat-epique-de-david-lisnard-contre-le-bouchon-attache_xt-20261214-1152.html",
-          "https://www.tf1.fr/tmc/quotidien-avec-yann-barthes/videos/yann-marguet-david-lisnard-une-nouvelle-energie-mais-un-vieux-carburant_xt-20261217-1684.html",
-          "https://www.tf1.fr/lci/la-matinale-618/videos/la-matinale-lci-du-dimanche-13-decembre-2026_rp-20261213-2299.html",
-          "https://www.tf1.fr/tmc/quotidien-avec-yann-barthes/videos/avec-les-orphelins-de-la-politique-natacha-polony-fait-salle-comble_xt-20261214-0913.html"
+          "https://www.tf1.fr/tf1/c-est-canteloup/videos/cest-canteloup-du-18-decembre-2026_rp-20261203-0353.html",
+          "https://www.tf1.fr/lci/brunet-sans-filtre/videos/brunet-sans-filtre-du-mercredi-16-decembre-2026_rp-20261216-3283.html",
+          "https://www.tf1.fr/tf1/c-est-canteloup/videos/cest-canteloup-du-16-decembre-2026_rp-20261127-5563.html",
+          "https://www.tf1.fr/tmc/quotidien-avec-yann-barthes/videos/invites-margot-haddad-et-gallagher-fenwick-donald-trump-et-xi-jinping-vont-ils-se-partager-le-monde_xt-20261215-8859.html"
         ],
         "apercu": [
-          "https://www.tf1.fr/tf1/les-freres-scott/news/sophia-bush-ravissante-a-presentation-nouvelles-series-6805830.ht | 2016-05-19T10:17:55+02:00",
-          "https://www.tf1.fr/tmc/quotidien-avec-yann-barthes/videos/petit-q-usher.html | 2017-09-04T21:02:00+02:00",
-          "https://www.tf1.fr/tf1/danse-avec-les-stars/videos/best-of-top-5.html | 2018-12-05T13:05:00+01:00",
-          "https://www.tf1.fr/tf1/robin-des-bois/videos/robin-des-bois-s01-e13-la-fleche-magique-97821401.html | 2026-10-07T09:00:00+02:00",
-          "https://www.tf1.fr/tf1/le-nombre-magique-de-noel/videos/le-nombre-magique-de-noel-68545710.html | 2026-10-28T09:00:00+01:00",
-          "https://www.tf1.fr/fr-dz/tf1/star-academy/news/jaime-trop-ambre-revient-au-chateau-de-la-star-academy-et-chant | 2026-11-05T14:59:04+01:00"
+          "https://www.tf1.fr/tf1/tfou-danimation/news/concours-tfou-danimation-edition-2024-25-52881427.html | 2024-11-05T21:15:00+01:00",
+          "https://www.tf1.fr/ina/ina-hip-hop/videos/1997-rocca-et-raphael-les-jeunes-de-lunivers-06256876.html | 2026-04-14T16:00:00+02:00",
+          "https://www.tf1.fr/tf1-series-films/la-vengeance-de-veronica/videos/la-vengeance-de-veronica-s01-e66-74126824. | 2026-04-10T09:00:00+02:00",
+          "https://www.tf1.fr/ina/nos-annees-tele/videos/fabrice-luchini-fait-son-show-16866807.html | 2026-04-14T16:00:00+02:00",
+          "https://www.tf1.fr/tf1/the-voice/videos/the-voice-2021-quentin-malo-vs-luc-laversanne-chantent-ne-quelque-part | 2021-03-27T23:15:00+01:00",
+          "https://www.tf1.fr/fr-dz/tf1/chicago-med/news/chicago-med-5-choses-a-savoir-oliver-platt-4554724.html | 2017-01-10T17:27:48+01:00"
         ],
-        "duree_s": 65
+        "duree_s": 66
       },
       "LCI.fr": {
         "sitemapsLus": [
@@ -272,7 +272,7 @@
           "https://www.tf1info.fr/sitemap-videos-23.xml (0 retenue(s))",
           "https://www.tf1info.fr/sitemap-videos-24.xml (0 retenue(s))",
           "https://www.tf1info.fr/sitemap-videos-25.xml (0 retenue(s))",
-          "https://www.tf1info.fr/sitemap-videos-26.xml (126 retenue(s))",
+          "https://www.tf1info.fr/sitemap-videos-26.xml (124 retenue(s))",
           "https://www.tf1info.fr/sitemap-videos-3.xml (0 retenue(s))",
           "https://www.tf1info.fr/sitemap-videos-4.xml (0 retenue(s))",
           "https://www.tf1info.fr/sitemap-videos-5.xml (0 retenue(s))",
@@ -282,9 +282,9 @@
           "https://www.tf1info.fr/sitemap-videos-9.xml (0 retenue(s))",
           "https://www.tf1info.fr/sitemap-contents-0.xml (0 retenue(s))"
         ],
-        "pagesVues": 278622,
-        "pagesRecentes": 174,
-        "retenues": 131,
+        "pagesVues": 278616,
+        "pagesRecentes": 171,
+        "retenues": 129,
         "exemples": [
           "https://www.tf1info.fr/politique/elections/presidentielle/election-presidentielle-2027-teddy-riner-s-interpose-lors-d-une-bagarre-et-dement-toute-mise-en-scene-2484864.html",
           "https://www.tf1info.fr/politique/elections/videos/video-info-infox-election-presidentielle-un-candidat-gagne-t-il-un-million-d-euros-apres-avoir-recolte-500-parrainages-82535-2484866.html",
@@ -292,14 +292,14 @@
           "https://www.tf1info.fr/politique/elections/presidentielle/video-une-vraie-treve-morale-comment-les-candidats-a-l-election-presidentielle-ont-adresse-leurs-voeux-a-noel-2484798.html"
         ],
         "apercu": [
-          "https://www.tf1info.fr/international/une-operation-de-trump-a-cuba-un-navire-militaire-americain-repere-par-de | 2026-12-26T17:39:16.202+01:00",
+          "https://www.tf1info.fr/international/videos/video-crans-montana-ce-que-l-enquete-revele-99370-2485001.html | 2026-12-26T21:50:16.000+01:00",
           "https://www.tf1info.fr/politique/revue-de-presse-de-renaud-pila-la-gauche-qui-inquiete-1125957.html | 2014-02-17T10:34:00.000+01:00",
           "https://www.tf1info.fr/sciences-et-innovation/video-explore-hubble-fete-ses-28-ans-le-telescope-spatial-envoie | 2018-04-25T10:24:10.265+02:00",
           "https://www.tf1info.fr/international/guerre-ukraine-russie-oleksandr-syrsky-le-cerveau-derriere-la-fulgurante- | 2022-09-14T13:33:20.601+02:00",
           "https://www.tf1info.fr/societe/reforme-des-retraites-nouvelle-mobilisation-ce-samedi-21-janvier-a-paris-manife | 2023-01-20T17:46:07.663+01:00",
           "https://www.tf1info.fr/societe/enquete-le-sol-qui-se-derobe-sous-leurs-pieds-les-catiches-du-nord-ces-galeries | 2023-06-02T17:21:16.019+02:00"
         ],
-        "duree_s": 49
+        "duree_s": 47
       },
       "LCP.fr": {
         "sitemapsLus": [
@@ -335,7 +335,7 @@
           "https://lcp.fr/sitemap.xml.gz : HTTP Error 404: Not Found",
           "https://lcp.fr/sitemap_index.xml : HTTP Error 404: Not Found"
         ],
-        "duree_s": 15
+        "duree_s": 12
       },
       "Public Sénat": {
         "sitemapsLus": [
@@ -387,7 +387,7 @@
           "https://www.publicsenat.fr/emission/au-bonheur-des-livres/au-bonheur-de-laurent-mauvignier-e7 | 2026-11-01T06:40:36+00:00",
           "https://www.publicsenat.fr/emission/agenda-2050-ailleurs-cest-deja-demain/en-australie-une-ville-sous-terre-e2 | 2026-12-19T07:55:49+00:00"
         ],
-        "duree_s": 20
+        "duree_s": 22
       },
       "france.tv": {
         "sitemapsLus": [
@@ -397,18 +397,18 @@
           "www.france.tv/sitemaps/program/france-2_elections-municipales-2020.xml (0 retenue(s))",
           "ttps://www.france.tv/sitemaps/program/france-2_presidentielle-2022.xml (0 retenue(s))",
           "aps/program/france-5_c-a-vous-la-suite_c-a-vous-la-suite-saison-18.xml (14 retenue(s))",
-          "ww.france.tv/sitemaps/program/france-5_c-a-vous_c-a-vous-saison-18.xml (36 retenue(s))",
+          "ww.france.tv/sitemaps/program/france-5_c-a-vous_c-a-vous-saison-18.xml (35 retenue(s))",
           "ogram/france-5_c-politique-la-suite_c-politique-la-suite-saison-18.xml (4 retenue(s))",
           "nce.tv/sitemaps/program/france-5_c-politique_c-politique-saison-18.xml (4 retenue(s))",
           "https://www.france.tv/sitemaps/program/france-5_c-a-vous_saison-17.xml (75 retenue(s))",
           "ps://www.france.tv/sitemaps/program/france-5_c-politique_saison-17.xml (4 retenue(s))",
           "ww.france.tv/sitemaps/program/france-5_c-a-vous-la-suite_saison-17.xml (5 retenue(s))",
           "ww.france.tv/sitemaps/program/france-5_c-a-vous-la-suite_saison-16.xml (0 retenue(s))",
-          "w.france.tv/sitemaps/program/france-5_c-ce-soir_c-ce-soir-saison-7.xml (5 retenue(s))",
-          "https://www.france.tv/sitemaps/program/france-5_c-a-vous.xml (67 retenue(s))",
+          "w.france.tv/sitemaps/program/france-5_c-ce-soir_c-ce-soir-saison-7.xml (4 retenue(s))",
+          "https://www.france.tv/sitemaps/program/france-5_c-a-vous.xml (66 retenue(s))",
           "https://www.france.tv/sitemaps/program/france-5_c-a-vous-la-suite.xml (18 retenue(s))",
-          "https://www.france.tv/sitemaps/program/france-5_c-ce-soir.xml (5 retenue(s))",
-          "https://www.france.tv/sitemaps/program/france-5_c-dans-l-air.xml (13 retenue(s))",
+          "https://www.france.tv/sitemaps/program/france-5_c-ce-soir.xml (4 retenue(s))",
+          "https://www.france.tv/sitemaps/program/france-5_c-dans-l-air.xml (12 retenue(s))",
           "https://www.france.tv/sitemaps/program/france-5_c-politique.xml (8 retenue(s))",
           "tps://www.france.tv/sitemaps/program/france-5_c-politique-la-suite.xml (4 retenue(s))",
           "https://www.france.tv/sitemaps/program/france-2_cash-investigation.xml (0 retenue(s))",
@@ -419,12 +419,12 @@
           "https://www.france.tv/sitemaps/program/france-24_face-a-face.xml (0 retenue(s))",
           "https://www.france.tv/sitemaps/program/france-2_infrarouge.xml (1 retenue(s))",
           "https://www.france.tv/sitemaps/program/france-2_l-evenement.xml (0 retenue(s))",
-          "//www.france.tv/sitemaps/program/france-5_l-invite-de-c-dans-l-air.xml (6 retenue(s))",
+          "//www.france.tv/sitemaps/program/france-5_l-invite-de-c-dans-l-air.xml (7 retenue(s))",
           "https://www.france.tv/sitemaps/program/france-24_le-debat.xml (0 retenue(s))"
         ],
-        "pagesVues": 5705,
-        "pagesRecentes": 825,
-        "retenues": 272,
+        "pagesVues": 5702,
+        "pagesRecentes": 821,
+        "retenues": 268,
         "exemples": [
           "https://www.france.tv/france-5/c-a-vous-la-suite/c-a-vous-la-suite-saison-18/9239338-nos-politiques-sous-les-tropiques-ou-pas-le-meilleur-pour-la-fin-d-andrea-bruche.html",
           "https://www.france.tv/france-5/c-a-vous-la-suite/c-a-vous-la-suite-saison-18/9235120-raphael-glucksmann-voit-l-avenir-le-meilleur-pour-la-fin-d-andrea-bruche.html",
@@ -436,10 +436,10 @@
           "https://www.france.tv/france-2/l-emission-politique/saison-2/723575-l-emission-politique.html | 2021-12-07T14:22:26+01:00",
           "https://www.france.tv/france-2/elections-municipales-2020/1304565-elections-municipales-2020.html | 2025-02-27T19:45:06+01:00",
           "https://www.france.tv/france-2/presidentielle-2022/3284233-2nd-tour-partie-3.html | 2023-06-29T09:53:54+02:00",
-          "https://www.france.tv/france-5/c-a-vous-la-suite/9173752-best-of.html | 2026-12-25T12:44:04+01:00",
-          "https://www.france.tv/france-5/c-a-vous/9178333-best-of.html | 2026-12-25T23:57:04+01:00"
+          "https://www.france.tv/france-5/c-a-vous-la-suite/9195250-best-of.html | 2026-12-26T21:53:33+01:00",
+          "https://www.france.tv/france-5/c-a-vous/9195262-best-of.html | 2026-12-26T21:12:44+01:00"
         ],
-        "duree_s": 7
+        "duree_s": 19
       },
       "arte.tv": {
         "sitemapsLus": [
@@ -464,7 +464,7 @@
       },
       "CNews.fr": {
         "sitemapsLus": [
-          "https://www.cnews.fr/googlenews.xml (11 retenue(s))",
+          "https://www.cnews.fr/googlenews.xml (9 retenue(s))",
           "index https://www.cnews.fr/sitemap.xml (225)",
           "https://www.cnews.fr/sitemap.xml?page=1 (0 retenue(s))",
           "https://www.cnews.fr/sitemap.xml?page=2 (0 retenue(s))",
@@ -475,12 +475,12 @@
         ],
         "pagesVues": 12100,
         "pagesRecentes": 84,
-        "retenues": 11,
+        "retenues": 9,
         "exemples": [
+          "https://www.cnews.fr/videos/france/2026-12-26/raphael-stainville-marine-le-pen-resiste-tout-que-ce-soient-les-polemiques",
           "https://www.cnews.fr/monde/2026-12-26/coree-du-nord-kim-jong-un-et-sa-fille-inaugurent-une-nouvelle-station-de-ski-pres",
           "https://www.cnews.fr/france/2026-12-26/presidentielle-voici-combien-danciens-premiers-ministres-ont-deja-ete-candidats",
-          "https://www.cnews.fr/france/2026-12-26/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-jean-luc",
-          "https://www.cnews.fr/france/2026-12-25/francois-hollande-partage-une-video-humoristique-la-retour-vers-le-futur-pour"
+          "https://www.cnews.fr/france/2026-12-26/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-jean-luc"
         ],
         "erreurs": [
           "https://www.cnews.fr/sitemap-news.xml : HTTP Error 404: Not Found",
@@ -488,14 +488,14 @@
           "https://www.cnews.fr/news-sitemap.xml : HTTP Error 404: Not Found"
         ],
         "apercu": [
-          "https://www.cnews.fr/france/2026-12-26/meteo-jusqua-quand-va-t-il-pleuvoir-1979125 | 2026-12-26T16:54:48+00:00",
+          "https://www.cnews.fr/videos/france/2026-12-26/raphael-stainville-marine-le-pen-resiste-tout-que-ce-soient-les- | 2026-12-26T20:55:29+00:00",
           "https://www.cnews.fr/ | sans date",
           "https://www.cnews.fr/politique/2012-03-13/parrainages-les-candidats-qui-les-ont-ceux-qui-les-cherchent-encore- | 2012-03-13T14:56:32+01:00",
           "https://www.cnews.fr/france/2012-03-28/10-apres-nanterre-rebaptise-ses-rues-11550 | 2012-03-28T09:47:34+02:00",
           "https://www.cnews.fr/france/2012-04-10/attentats-du-flnc-16-ans-requis-lencontre-de-pasqualaggi-16154 | 2012-04-10T23:41:02+02:00",
           "https://www.cnews.fr/france/2012-04-25/quelque-150-feministes-appellent-voter-francois-hollande-20988 | 2012-04-25T11:30:01+02:00"
         ],
-        "duree_s": 2
+        "duree_s": 3
       },
       "M6+": {
         "sitemapsLus": [
@@ -530,27 +530,27 @@
           "https://www.m6.fr/sitemap-630.xml (0 retenue(s))",
           "https://www.m6.fr/sitemap-629.xml (0 retenue(s))"
         ],
-        "pagesVues": 2713,
-        "pagesRecentes": 191,
+        "pagesVues": 2710,
+        "pagesRecentes": 192,
         "retenues": 4,
         "exemples": [
+          "https://www.m6.fr/66-minutes-grand-format-p_28004",
           "https://www.m6.fr/zone-interdite-p_845",
           "https://www.m6.fr/enquete-exclusive-p_831",
-          "https://www.m6.fr/66-minutes-grand-format-p_28004",
           "https://www.m6.fr/66-minutes-p_825"
         ],
         "apercu": [
           "https://www.m6.fr/dragon-ball-daima-p_28601 | 2026-12-26T11:51:00.000Z",
-          "https://www.m6.fr/alias-p_26578/s1-e18-point-faible-c_13102780 | sans date",
-          "https://www.m6.fr/alias-p_26578/s4-e9-dernier-recours-c_13103328 | sans date",
-          "https://www.m6.fr/pokemon-p_17017/la-fin-dune-epoque-c_13065691 | sans date",
-          "https://www.m6.fr/alias-p_26578/s5-e13-30-secondes-c_13102800 | sans date",
-          "https://www.m6.fr/pokemon-p_17017/les-remedes-pokemon-c_13065702 | sans date"
+          "https://www.m6.fr/alias-p_26578/s1-e15-page-47-c_13102799 | sans date",
+          "https://www.m6.fr/alias-p_26578/s1-e7-ciel-jaune-c_13102789 | sans date",
+          "https://www.m6.fr/pokemon-p_17017/une-victoire-redoutee-c_13065681 | sans date",
+          "https://www.m6.fr/pokemon-p_17017/les-envahisseurs-c_13064154 | sans date",
+          "https://www.m6.fr/pokemon-p_17017/tout-feu-tout-flamme-c_13017914 | sans date"
         ],
         "erreurs": [
           "https://www.m6.fr/sitemap-googlenews.xml : no element found: line 1, column 0"
         ],
-        "duree_s": 16
+        "duree_s": 9
       },
       "myCANAL": {
         "sitemapsLus": [
@@ -588,24 +588,24 @@
       }
     },
     "lues": 285,
-    "nouvelles": 1611,
-    "total": 2136
+    "nouvelles": 1606,
+    "total": 2129
   },
-  "nombreReplays": 2136,
+  "nombreReplays": 2129,
   "parSection": {
-    "politique": 2101,
+    "politique": 2094,
     "documentaire": 35
   },
   "parPlateforme": {
     "myCANAL": 128,
+    "CNews.fr": 226,
     "YouTube": 400,
+    "france.tv": 169,
     "BFMTV.com": 350,
-    "CNews.fr": 227,
     "LCP.fr": 61,
-    "france.tv": 171,
     "Public Sénat": 233,
-    "TF1+": 170,
-    "LCI.fr": 146,
+    "TF1+": 168,
+    "LCI.fr": 144,
     "arte.tv": 246,
     "M6+": 4
   }
